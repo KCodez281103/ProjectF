@@ -1,2 +1,17 @@
 # ProjectF
-This repo will cover the fundamentals learned over the period of 8 months, I will focus on core skills including AI Agentic orchestration, Low level programming &amp; python/SQL ( Fundamentals - Advanced ). The repo will further include micro-projects to test my knowledge and a massive project as proof of skill. 
+
+This repo covers the fundamentals learned over a period of 8 months. The focus is on commercially viable core skills: agent AI orchestration, low-level / low-latency programming, and algorithmic programming, with Python/SQL (fundamentals to advanced) as the starting foundation.
+
+Each track combines three things:
+
+- **Theory**: notes on the concepts behind the code.
+- **Micro-projects**: small, focused tasks that test one idea at a time.
+- **Capstone**: one large project at the end, as proof of skill.
+
+## Tracks
+
+| Folder | Track |
+| --- | --- |
+| [`agents/`](agents/) | Agent AI orchestration |
+| [`low-latency/`](low-latency/) | Low-latency programming |
+| [`algorithms/`](algorithms/) | Algorithmic programming |
