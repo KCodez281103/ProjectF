@@ -1,0 +1,6 @@
+Understanding python project structures: 
+1. Virtual environments - Ensures projects have their own packages 
+2. Pyproject.toml - single project file that describes a project 
+3. Lock files - holds the exact version of every package 
+4. UV - Tool that manages python versions 
+5. Src layout - prevents tests from importing code from working directory
